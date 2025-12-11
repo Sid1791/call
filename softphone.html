@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family:Arial; padding: 10px">
+    <h3>Demo Softphone</h3>
+
+    <button onclick="screenPop()">Simulate Incoming Call</button>
+    <br><br>
+
+    <script>
+        function screenPop() {
+            // This opens a Contact with phone number "12345"
+            Microsoft.CIFramework.searchAndOpenRecords("contact", "telephone1", "12345")
+                .then(() => alert("Screen Pop Triggered"))
+                .catch((e) => alert("Error: " + e));
+        }
+    </script>
+</body>
+</html>
